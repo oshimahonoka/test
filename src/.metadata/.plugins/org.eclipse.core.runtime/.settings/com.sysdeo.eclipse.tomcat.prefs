@@ -1,0 +1,7 @@
+tomcatDir=C:/Users/h_oshima/Desktop/javaproject大島保乃加/tomcat/9
+eclipse.preferences.version=1
+fixTomcatHomeBug=fixed
+contextsDir=C:/Users/h_oshima/Desktop/javaproject大島保乃加/tomcat/9/conf/Catalina/localhost
+tomcatVersion=tomcatV9
+computeSourcePath=true
+tomcatConfigFile=C:/Users/h_oshima/Desktop/javaproject大島保乃加/tomcat/9/conf/server.xml

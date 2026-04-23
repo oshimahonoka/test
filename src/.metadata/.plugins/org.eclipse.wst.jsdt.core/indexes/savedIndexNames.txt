@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+C:\Users\h_oshima\Desktop\java_2573438_‘å“‡•Û”T‰Á\javaTest_2573438\src\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2496871474.index
+2519658933.index
+1746274612.index
+970984086.index
+4223281239.index
